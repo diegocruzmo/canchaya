@@ -1,0 +1,167 @@
+.recordFilters {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #dfe9e4;
+}
+.recordFilters label {
+  margin: 0;
+  min-width: 0;
+  font-size: 13px;
+  color: #476658;
+}
+.recordFilters svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.recordFilters select,
+.recordFilters input {
+  height: 44px;
+  margin-top: 9px;
+  font-size: 14px;
+  color: #12392b;
+}
+.bookingList > .row p {
+  font-size: 13px;
+}
+.bookingList .record {
+  margin: 0 0 14px;
+  padding: 20px;
+  scroll-margin-top: 20px;
+}
+.record .recordCode {
+  font-size: 12px;
+  font-weight: 750;
+  color: #007047;
+  letter-spacing: 0.08em;
+}
+.record h3 {
+  margin: 10px 0 0;
+  font-size: 19px;
+}
+.record p {
+  margin: 5px 0 10px;
+  font-size: 14px;
+}
+.recordTools,
+.cancelOptions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  border-top: 1px solid #deebe5;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+.recordTools .link {
+  margin-right: auto;
+}
+.recordTools button:not(.link) {
+  font-size: 13px;
+  padding: 11px 14px;
+}
+.recordTools > button:last-child:not(.link) {
+  color: #973838;
+  background: #fff2f2;
+}
+.cancelOptions button {
+  flex: 1;
+  font-size: 14px;
+  padding: 13px 9px;
+}
+.cancelOptions button[type="submit"] {
+  background: #ac3636;
+}
+.log {
+  padding-left: 16px;
+  list-style: none;
+  margin: 24px 0 0;
+}
+.log li {
+  position: relative;
+  padding: 0 0 22px 20px;
+  border-left: 2px solid #cae5d9;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.log li:before {
+  content: "";
+  background: #008454;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: -7px;
+  top: 4px;
+}
+.log small,
+.log del {
+  display: block;
+  color: #65736b;
+  margin: 3px 0 8px;
+}
+.log p {
+  background: #f6f8f7;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 6px 0;
+}
+dialog .summary {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .recordFilters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 13px;
+  }
+  .recordFilters label:first-child {
+    grid-column: 1/-1;
+  }
+  .recordFilters select {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .recordTools > .link {
+    flex-basis: 100%;
+    justify-content: flex-start;
+    min-height: 36px;
+  }
+  .recordTools button:not(.link),
+  .recordTools form {
+    flex: 1;
+    min-height: 44px;
+  }
+  .recordTools form button {
+    width: 100%;
+  }
+  .bookingList .record {
+    padding: 15px;
+  }
+  .recordTools button:first-child:last-child {
+    min-height: 32px;
+  }
+}
+
+.moveDate {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  position: relative;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #ccdcd5;
+  margin-top: 6px;
+}
+.moveDate input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+}

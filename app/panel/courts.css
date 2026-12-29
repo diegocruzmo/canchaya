@@ -1,0 +1,302 @@
+.courtGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 335px), 1fr));
+  gap: 22px;
+}
+.courtHeading,
+.courtProgress,
+.baseRate,
+.courtNumbers,
+.tileButtons,
+.courtMeta,
+.choosePhoto span,
+.courtWarning,
+.stateChoice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.courtHeading,
+.courtProgress,
+.baseRate,
+.courtNumbers,
+.tileButtons {
+  justify-content: space-between;
+}
+.courtHeading {
+  margin: 26px 0 16px;
+  flex-wrap: wrap;
+}
+.courtHeading h3 {
+  font-size: 20px;
+}
+.courtHeading span,
+.courtMeta,
+.baseRate,
+.courtProgress,
+.courtNumbers,
+.stateChoice small {
+  font-size: 13px;
+  color: #536b61;
+}
+.courtTile {
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #dfeae4;
+  box-shadow: 0 4px 14px #073d2c06;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.courtImage {
+  position: relative;
+  aspect-ratio: 2;
+  max-height: 300px;
+  width: 100%;
+}
+.courtImage .enlarge {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background: #dfe9e5;
+}
+.courtImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s;
+}
+.courtImage .enlarge:hover img {
+  transform: scale(1.025);
+}
+.enlarge svg {
+  position: absolute;
+  bottom: 13px;
+  right: 13px;
+  padding: 9px;
+  background: #06281cc2;
+  border-radius: 11px;
+  box-sizing: content-box;
+}
+.courtImage .statePill {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  border-radius: 25px;
+  background: #fff;
+  color: #075c39;
+  box-shadow: 0 3px 12px #09231f24;
+  padding: 10px 13px;
+  font-size: 13px;
+  gap: 7px;
+}
+.statePill i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #09a764;
+}
+.statePill[data-state="Inactiva"] i {
+  background: #83908a;
+}
+.statePill[data-state="Inactiva"] {
+  color: #47554d;
+}
+.statePill[data-state="En mantenimiento"] {
+  background: #fff2ce;
+  color: #77450a;
+}
+.tileContent {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.courtMeta {
+  margin-top: 8px;
+}
+.baseRate {
+  margin: 18px 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e8eee9;
+}
+.baseRate strong {
+  font-size: 16px;
+  color: #103d2e;
+}
+.courtProgress b {
+  color: #007546;
+  font-size: 15px;
+}
+.courtBar {
+  display: block;
+  background: #e9f1ed;
+  height: 8px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 9px 0 16px;
+}
+.courtBar i {
+  background: #00945a;
+  display: block;
+  height: 100%;
+  border-radius: 10px;
+}
+.courtNumbers {
+  font-size: 12px;
+  padding-bottom: 19px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.courtNumbers b {
+  display: block;
+  color: #113c2d;
+  font-size: 16px;
+  margin-top: 5px;
+}
+.tileButtons {
+  border-top: 1px solid #e5ebe7;
+  padding-top: 14px;
+  gap: 4px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+.tileButtons button {
+  color: #144d38;
+  font-size: 13px;
+  padding: 10px 4px;
+  gap: 5px;
+  background: white;
+  border-radius: 9px;
+}
+.tileButtons button:first-child {
+  background: #e6f6ed;
+  color: #00673f;
+  padding: 10px;
+}
+.tileButtons button:hover {
+  background: #e6f6ed;
+}
+.courtWarning {
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff3de;
+  color: #844d11;
+  margin: 0 0 12px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.courtFull,
+.copyPhoto,
+.choosePhoto img {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  margin: 16px 0;
+  max-height: 72vh;
+  object-fit: contain;
+}
+dialog:has(.courtFull) {
+  width: min(92vw, 1020px);
+  overflow-wrap: anywhere;
+}
+.copyPhoto,
+.choosePhoto img {
+  max-height: 175px;
+  object-fit: cover;
+}
+.choosePhoto input {
+  font-size: 13px;
+}
+.stateChoice {
+  padding: 14px;
+  gap: 14px;
+  border: 1px solid #d3e1d9;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.stateChoice svg {
+  flex: none;
+}
+.stateChoice small {
+  display: block;
+  margin-top: 5px;
+  line-height: 1.45;
+  font-weight: 450;
+}
+.stateChoice input {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  accent-color: #008454;
+  margin: 0 0 0 auto;
+}
+.stateChoice:has(:checked) {
+  background: #edf9f0;
+  border-color: #008454;
+}
+.courtReport .switchGraph {
+  margin: 18px 0;
+}
+.courtReport .switchGraph button {
+  flex: 1;
+  padding: 10px;
+}
+.dayStat {
+  display: grid;
+  grid-template-columns: 52px 1fr minmax(80px, auto);
+  font-size: 13px;
+  width: 100%;
+  padding: 12px 9px;
+  background: white;
+  color: #2c5746;
+  text-align: left;
+}
+.dayStat[aria-pressed="true"] {
+  background: #e6f6ee;
+}
+.dayStat .courtBar {
+  margin: 0;
+}
+.dayStat b {
+  text-align: right;
+}
+@media (max-width: 640px) {
+  .tileContent {
+    padding: 15px;
+  }
+  .courtGrid {
+    gap: 16px;
+  }
+  .courtHeading {
+    margin: 18px 0 12px;
+  }
+  .courtHeading h3 {
+    font-size: 18px;
+  }
+  .courtImage {
+    aspect-ratio: 1.82;
+  }
+  .tileButtons button {
+    font-size: 12px;
+    min-height: 42px;
+  }
+  .courtNumbers {
+    font-size: 11px;
+  }
+  .courtNumbers b {
+    font-size: 14px;
+  }
+}
+@media (max-width: 370px) {
+  .tileButtons button {
+    flex: 1;
+    flex-direction: column;
+  }
+  .tileButtons button:first-child {
+    padding: 7px 3px;
+  }
+}
